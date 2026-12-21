@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier><Extensions>cpp;c</Extensions></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{93995380-89BD-4B04-88EB-625FBE52EBFB}</UniqueIdentifier><Extensions>h;hpp</Extensions></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{2CE1DA0D-1BE2-4B13-B078-C8DF1B3A4F4D}</UniqueIdentifier><Extensions>txt</Extensions></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="GroceryTracker.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClInclude Include="GroceryTracker.h"><Filter>Header Files</Filter></ClInclude>
+    <None Include="CS210_Project_Three_Input_File.txt"><Filter>Resource Files</Filter></None>
+  </ItemGroup>
+</Project>
